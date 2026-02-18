@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nico\\Desktop\\CursoEF\\01-Introduccion\\Introduccion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57079A95-996E-B73F-E3F0-5C487D03B8D7}|Introduccion.csproj|c:\\users\\nico\\desktop\\cursoef\\01-introduccion\\introduccion\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57079A95-996E-B73F-E3F0-5C487D03B8D7}|Introduccion.csproj|solutionrelative:applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57079A95-996E-B73F-E3F0-5C487D03B8D7}|Introduccion.csproj|c:\\users\\nico\\desktop\\cursoef\\01-introduccion\\introduccion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57079A95-996E-B73F-E3F0-5C487D03B8D7}|Introduccion.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nico\\Desktop\\CursoEF\\01-Introduccion\\Introduccion\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\nico\\Desktop\\CursoEF\\01-Introduccion\\Introduccion\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T15:10:44.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nico\\Desktop\\CursoEF\\01-Introduccion\\Introduccion\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\nico\\Desktop\\CursoEF\\01-Introduccion\\Introduccion\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T15:04:09.074Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

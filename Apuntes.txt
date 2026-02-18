@@ -1,0 +1,14 @@
+01-Introduccion
+
+Instalar el dotnet CLI -> dotnet tool install --global dotnet-ef
+Instalar los paquetes nuget:
+	Microsoft.EntityFrameworkCore.Sqlserver
+	Microsoft.EntityFrameworkCore.Tools
+
+Migraciones: 
+	Add-Migration Inicial
+	Update-Database
+
+Remover migracion: Remove-migration
+
+Para trabajar con localizaciones: Microsoft.EntityFrameworkCore.SqlServer.NetTopologySuite
